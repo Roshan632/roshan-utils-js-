@@ -1,0 +1,9 @@
+{
+  "name": "roshan-utils-js",
+  "version": "1.0.0",
+  "description": "JavaScript utility functions by Roshan Yadav",
+  "main": "index.js",
+  "keywords": ["javascript", "utils"],
+  "author": "Roshan Yadav",
+  "license": "MIT"
+}
